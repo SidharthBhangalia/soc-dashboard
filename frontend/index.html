@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SOC Security Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">
+  <h1 class="title">SOC SECURITY DASHBOARD</h1>
+  <p class="subtitle">Realtime threat signals from your CloudWatch metrics</p>
+</div>
+
+<div class="dashboard">
+  <div class="row row--top">
+    <div class="card card--1" style="--d:80ms" data-anim>
+      <h2>Server Status</h2>
+      <div class="detail">
+        <p id="status">Running</p>
+      </div>
+    </div>
+
+    <div class="card card--2" style="--d:160ms" data-anim>
+      <h2>Failed SSH Attempts</h2>
+      <div class="detail">
+        <div class="number-wrap">
+          <p id="attacks" class="metric-number">0</p>
+          <canvas id="attacksSpark" class="spark" aria-label="Failed SSH Attempts sparkline" role="img"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card--3" style="--d:240ms" data-anim>
+      <h2>CPU Usage</h2>
+      <div class="detail">
+        <p id="cpu" class="metric-number">0%</p>
+        <div class="meter" aria-label="CPU usage meter">
+          <div id="cpuFill" class="meter-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row row--bottom">
+    <div class="card card--4" style="--d:320ms" data-anim>
+      <h2>Network Traffic</h2>
+      <div class="detail">
+        <p id="network" class="metric-number">0 KB/s</p>
+        <div class="meter" aria-label="Network traffic meter">
+          <div id="networkFill" class="meter-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card--5" style="--d:400ms" data-anim>
+      <h2>Security Alerts</h2>
+      <div class="detail">
+        <p id="alerts" class="alert-text">None</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
