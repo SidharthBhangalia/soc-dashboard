@@ -40,14 +40,14 @@ Custom SOC Dashboard
 ## 📸 Screenshots
 
 ### 🔹 AWS CloudWatch Dashboard
-
 ![AWS Dashboard](screenshots/cloudwatch-dashboard.png)
 
 ### 🔹 Custom SOC Dashboard
-
 ![Custom Dashboard](screenshots/soc-dashboard.png)
 
----
+### 🔹 SSH Alert Notification
+![SSH Alert](screenshots/ssh-alert.png)
+
 
 ## 🛠️ Tech Stack
 
